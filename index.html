@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نگرش فروش | قبل از جلسه‌ی بعدی</title>
+<meta name="description" content="نسخه‌ی تعاملی ویدیوی «نگرش فروش»: سرمایه‌ی یه کار معمولی، سه طرح شروع، پورسانت شبکه و سی روز اول.">
+<meta name="theme-color" content="#F4ECDF">
+<meta property="og:title" content="نگرش فروش">
+<meta property="og:description" content="کسب‌وکار معمولی با یک میلیارد شروع می‌شه. اینجا، با یه سبد کالا.">
+<meta property="og:image" content="vid/poster.jpg">
+<link rel="preload" href="fonts/Vazirmatn-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar" aria-hidden="true"><i id="prog"></i></div>
+
+<main>
+<!-- ۱. قلاب -->
+<section class="hero" id="s-hook">
+  <img class="hero-img" src="img/fl-hero.webp" alt="" width="614" height="1078">
+  <div class="hero-txt">
+    <p class="kicker">قبل از جلسه‌ی بعدی با حامیت</p>
+    <h1>اگه همین الان می‌تونستی<br><em>یه چیز</em> رو توی زندگیت عوض کنی… چی بود؟</h1>
+    <div class="chips" role="radiogroup" aria-label="چی رو می‌خوای عوض کنی؟" id="wish">
+      <button role="radio" aria-checked="false" data-v="درآمدم">درآمدم</button>
+      <button role="radio" aria-checked="false" data-v="وقتم">وقتم</button>
+      <button role="radio" aria-checked="false" data-v="اینکه رئیس خودم باشم">رئیس خودم باشم</button>
+    </div>
+    <p class="hint" id="wish-note">یکی رو انتخاب کن و تا آخر نگهش دار. همه‌ی این صفحه درباره‌ی همونه.</p>
+    <ol class="four">
+      <li>یه کار معمولی واقعاً چقدر سرمایه می‌خواد؟</li>
+      <li>اینجا چقدر؟</li>
+      <li>پول دقیقاً از کجا میاد؟</li>
+      <li>از فردا چی کار کنم؟</li>
+    </ol>
+    <a class="btn" href="#s-jedi">شروع کنیم</a>
+  </div>
+</section>
+
+<section class="card video" id="s-video">
+  <p class="kicker">ترجیح می‌دی ببینی؟</p>
+  <h2>ویدیوی کامل، ۱۸ دقیقه</h2>
+  <video controls preload="none" playsinline poster="vid/poster.jpg" width="540" height="960">
+    <source src="vid/negaresh.mp4" type="video/mp4">
+  </video>
+  <p class="hint">یا همین صفحه رو قدم‌به‌قدم برو جلو و خودت انتخاب کن.</p>
+</section>
+
+<!-- ۲. امتحانی یا جدی -->
+<section id="s-jedi" class="sec">
+  <p class="num">۲</p>
+  <h2>امتحانی یا جدی؟</h2>
+  <p>تا حالا شده یه کاری رو امتحانی شروع کنی و وسطش وِل کنی؟ باشگاه، زبان، یه دوره؟ معمولاً دلیلش تنبلی نبوده. از اول، ته دلمون جدیش نگرفته بودیم.</p>
+  <div class="seg" role="radiogroup" aria-label="چطور میای؟" id="mode">
+    <button role="radio" aria-checked="false" data-v="t">امتحانی میام</button>
+    <button role="radio" aria-checked="false" data-v="j">جدی میام</button>
+  </div>
+  <p class="answer" id="mode-out" aria-live="polite"></p>
+  <p class="soft">روراست بگیم: اینجا کسی یه‌شبه پولدار نمی‌شه. این یه مسیره. ولی مسیری که از همون ماه‌های اول، همزمان که یاد می‌گیری، درآمد داره.</p>
+</section>
+
+<!-- ۳. یه کار معمولی -->
+<section id="s-shoghl" class="sec">
+  <p class="num">۳</p>
+  <h2>یه کار معمولی چقدر پول می‌خواد؟</h2>
+  <p>با شرایط الان، برای یه شهر بزرگ. روی هر کارت بزن.</p>
+  <div class="biz" id="biz"></div>
+  <h3 class="mt">کنار هم ببینشون</h3>
+  <p class="hint">سرمایه‌ی شروع، میلیون تومن</p>
+  <div class="bars" id="bars"></div>
+  <p class="answer">هیچ‌کدومشون درآمد تضمینی ندارن.</p>
+</section>
+
+<!-- ۴. اینجا -->
+<section id="s-inja" class="sec">
+  <p class="num">۴</p>
+  <h2>حالا اینجا رو ببین</h2>
+  <img class="pic" src="img/basket.webp" alt="یه سبد کالا" width="1100" height="826" loading="lazy">
+  <ul class="ticks" id="ticks">
+    <li>رهن و اجاره نداری</li>
+    <li>تولید، انبار، ارسال، مجوز و حسابداری با شرکته</li>
+    <li>محصولت برند داره و قیمتش روش چاپ شده</li>
+    <li>آموزشش رایگانه</li>
+    <li>یه تیم کنارته که خودشون این راه رو رفتن</li>
+  </ul>
+  <p>این سبد، رهن نیست که توی جیب صاحب‌مغازه بمونه. کالاست. یا خودت مصرفش می‌کنی، یا می‌فروشیش و نقدش می‌کنی.</p>
+  <blockquote>کسب‌وکار معمولی با یک میلیارد شروع می‌شه. اینجا، با یه سبد کالا.</blockquote>
+  <p class="soft">روراست: اینجا هم درآمد تضمینی نیست. هیچ کاری نیست.</p>
+</section>
+
+<!-- ۵. پول از کجا -->
+<section id="s-pool" class="sec">
+  <p class="num">۵</p>
+  <h2>پول از کجا میاد؟</h2>
+  <img class="pic" src="img/fl-customer.webp" alt="" width="707" height="1032" loading="lazy">
+  <p>تو همین الانش هم مشتری‌ای. هر ماه برای شامپو، کرم، صابون و خمیردندون پول می‌دی. فقط اون پول از دستت می‌ره و برنمی‌گرده.</p>
+  <div class="vs">
+    <div><b>داروخونه</b><span>فقط خریدار</span></div>
+    <div class="on"><b>اینجا</b><span>خریدار + سرمایه‌گذار</span></div>
+  </div>
+  <h3 class="mt">دو جور درآمد</h3>
+  <div class="two">
+    <div class="box"><b>۱. سود فروش</b><p>فرق قیمتی که مشتری می‌ده و قیمتی که تو می‌خری. همون روز دستت میاد. با تخفیف‌ها تا ۵۷٪.</p></div>
+    <div class="box"><b>۲. پورسانت شبکه</b><p>از فروش شبکه‌ت، تا سقف ۴۰٪، برای <u>کل</u> شبکه. هر ماه، روز سوم واریز می‌شه.</p></div>
+  </div>
+  <div class="calc">
+    <label for="net">فروش ماهانه‌ی تو و شبکه‌ت: <output id="net-o"></output></label>
+    <input type="range" id="net" min="10" max="1000" step="10" value="100">
+    <p class="big" id="net-r"></p>
+    <p class="hint">این سقف، مال کل شبکه‌ست و سهم خودت یه بخشی از همونه.</p>
+  </div>
+  <p class="soft">هیچ پولی بابت ثبت‌نام کسی داده نمی‌شه. درآمد فقط از فروش کالای واقعیه. این محصولا هیچ‌جا نیستن، نه مغازه و نه داروخونه. فقط از مشاورهای نَفیس.</p>
+</section>
+
+<!-- ۶. نگار -->
+<section id="s-negar" class="sec">
+  <p class="num">۶</p>
+  <h2>نگار، ۲۹ ساله <small>(یک مثال)</small></h2>
+  <img class="pic" src="img/negar.webp" alt="نگار پشت میز پذیرش مطب" width="1100" height="1348" loading="lazy">
+  <p>نگار منشی یه مطبه. حقوقش تا بیستم ماه تموم می‌شه. همیشه یه سالن کوچیک می‌خواست، ولی به رهن و اجاره که می‌رسید، بی‌خیال می‌شد.</p>
+  <p>با نَفیس که آشنا شد، اولش شک داشت. دید همون محصولایی که هر ماه می‌خره اینجا هم هست، اصل‌تر و ارزون‌تر. از خودش شروع کرد، بعد خواهرش، بعد همکاراش.</p>
+  <blockquote>نگار با چی شروع کرد؟ با تصمیم. نه با یک میلیارد سرمایه.</blockquote>
+  <p class="hint">نگار آدم فرضیه، ولی شبیه خیلی از کساییه که این راه رو اومدن.</p>
+</section>
+
+<!-- ۷. سه طرح -->
+<section id="s-pak" class="sec">
+  <p class="num">۷</p>
+  <h2>سه طرح شروع</h2>
+  <p class="tag">فقط از فروش خودت · بدون درآمد شبکه</p>
+  <div class="plans" role="radiogroup" aria-label="طرح شروع" id="plans"></div>
+  <div class="plan-out" id="plan-out" aria-live="polite"></div>
+
+  <h3 class="mt">گندم بکار</h3>
+  <p>یه دونه گندم بکاری، حدود هفتاد تا برداشت می‌کنی. زمین همونه، بارون همونه، زحمت کشاورز هم تقریباً همونه.</p>
+  <div class="seg" role="radiogroup" aria-label="چند دونه می‌کاری؟" id="seeds">
+    <button role="radio" aria-checked="true" data-v="1">۱</button>
+    <button role="radio" aria-checked="false" data-v="10">۱۰</button>
+    <button role="radio" aria-checked="false" data-v="10000">۱۰٬۰۰۰</button>
+  </div>
+  <div class="wheat"><canvas id="field" width="640" height="220" aria-hidden="true"></canvas><p class="big" id="harvest"></p></div>
+  <p class="answer">حالا تو، کدومش رو دوست داری بکاری؟</p>
+
+  <h3 class="mt">چرا طرح بزرگ‌تر؟</h3>
+  <p>کار تو توی هر سه طرح تقریباً یکیه. همون آدما، همون گفت‌وگوها. فرقش اینه که با چه دستی میای وسط میدون، و از هر فروش چند درصدش مال خودت می‌شه. کسی که محصول دستشه، همون لحظه تحویل می‌ده.</p>
+  <p>طرح بیزنس تقریباً اندازه‌ی اجاره‌ی یک ماه یه مغازه‌ست. ولی اجاره می‌ره و برنمی‌گرده. اینجا کالاست.</p>
+  <div class="rule">یه قانون: هر چی می‌خری، یا مصرف می‌کنی یا می‌فروشی. وقتی <b>۶۰ درصدش</b> رو مصرف کردی یا فروختی، سفارش بعدیت رو بزن.</div>
+  <p class="soft">محصولات رو تنها انتخاب نمی‌کنی. با حامیت یه فرم مشاوره پر می‌کنین. این عددها حساب نمونه‌ست، نه قول. درآمد هر کس به کار خودش بستگی داره.</p>
+</section>
+
+<!-- ۸. پورسانت شبکه -->
+<section id="s-jadval" class="sec">
+  <p class="num">۸</p>
+  <h2>پورسانت شبکه</h2>
+  <p class="tag">+ علاوه بر درآمد طرح خودت</p>
+  <p>فرض کن یه شبکه‌ی ۲۰ نفره داری؛ آدمایی که خودشون مصرف می‌کنن و به مشتری‌هاشون می‌فروشن. هر کدوم ماهی چقدر فروش بزنن؟</p>
+  <div class="seg four-seg" role="radiogroup" aria-label="فروش ماهانه‌ی هر نفر" id="per">
+    <button role="radio" aria-checked="true" data-i="0">۵ م</button>
+    <button role="radio" aria-checked="false" data-i="1">۱۰ م</button>
+    <button role="radio" aria-checked="false" data-i="2">۲۵ م</button>
+    <button role="radio" aria-checked="false" data-i="3">۵۰ م</button>
+  </div>
+  <div class="people" id="people" aria-hidden="true"></div>
+  <table class="tbl">
+    <caption>حساب نمونه، نه قول</caption>
+    <tbody id="net-tbl"></tbody>
+  </table>
+  <p class="soft">خیلی‌ها به این عددها نمی‌رسن. رسیدن بهش کار و زمان می‌خواد.</p>
+  <h3 class="mt">آینه‌ی چندوجهی</h3>
+  <p>توی هر چهار حالت، تقریباً همون‌قدر وقت و انرژی می‌ذاری. ولی برداشتت فرق می‌کنه، چون یکی شروع قوی‌تری داشته. تیمت دقیقاً تو رو کپی می‌کنه.</p>
+  <blockquote>تو فقط یه بار شروع می‌کنی. ولی جور شروع کردنت رو، تیمت سال‌ها تکرار می‌کنه.</blockquote>
+</section>
+
+<!-- ۹. تعهد -->
+<section id="s-taahod" class="sec">
+  <p class="num">۹</p>
+  <h2>حرفه‌ای‌ها حرفه‌ای شروع می‌کنن</h2>
+  <p>شاید داری می‌گی: «من پول ندارم.» اگه یه ماشین سه میلیاردی رو یک میلیارد بهت بدن، احتمالاً یه راهی برای خریدنش پیدا می‌کنی. چرا؟ چون مطمئنی می‌ارزه.</p>
+  <img class="pic" src="img/car.webp" alt="" width="1100" height="602" loading="lazy">
+  <p>پس شاید مسئله فقط پول نیست. شاید هنوز مطمئن نیستی این کار برات می‌ارزه. و این طبیعیه.</p>
+  <blockquote>بعضیا بهانه می‌تراشن. آدمای موفق، تعهد می‌تراشن.</blockquote>
+  <img class="pic" src="img/fl-diamond.webp" alt="" width="918" height="654" loading="lazy">
+  <p>الماس از تراش ساخته می‌شه و انسان از تلاش. لشکری که کشتی‌هاش رو آتیش زده و راه برگشت نداره، با همون آدما چند برابر قوی‌تر می‌جنگه.</p>
+
+  <div class="story" id="falcon">
+    <h3>حکایت شاهین</h3>
+    <div class="frame"><img id="falcon-img" src="img/falcon-1.webp" alt="شاهین روی شاخه نشسته" width="1100" height="472" loading="lazy"></div>
+    <p id="falcon-txt">پادشاهی دو شاهین جوون هدیه گرفت. اولی زود اوج گرفت. دومی از روز اول روی یه شاخه نشست و تکون نخورد. بهترین شاهین‌بازها هم نتونستن بلندش کنن.</p>
+    <button class="btn" id="falcon-btn">کشاورز چی کار کرد؟</button>
+  </div>
+  <p class="soft">اگه هنوز آماده نیستی، با پک شروع هم می‌تونی بیای. بفروش، و با سود همون برو سراغ پک بعدی.</p>
+</section>
+
+<!-- ۱۰. ولی -->
+<section id="s-vali" class="sec">
+  <p class="num">۱۰</p>
+  <h2>«ولی…»</h2>
+  <p>کدوم «ولی» مال توئه؟ بزن روش.</p>
+  <div class="acc" id="acc"></div>
+</section>
+
+<!-- ۱۱. سی روز -->
+<section id="s-siroz" class="sec">
+  <p class="num">۱۱</p>
+  <h2>سی روز اول</h2>
+  <p>فرض کن تصمیمت رو گرفتی. هر قدمی رو انجام دادی، تیکش رو بزن. روی همین گوشی می‌مونه.</p>
+  <ul class="checks" id="checks"></ul>
+  <div class="meter"><i id="meter"></i></div>
+  <h3 class="mt">سه قانون از روز اول</h3>
+  <ul class="nos">
+    <li>محصول رو زیر قیمت مصرف‌کننده نفروش.</li>
+    <li>توی سایت‌ها و فروشگاه‌های اینترنتی نذار.</li>
+    <li>ادعای درمانی نکن. محصول دارو نیست.</li>
+  </ul>
+  <p class="soft">این قانونا از تو و از کل تیمت محافظت می‌کنن.</p>
+</section>
+
+<!-- ۱۲. پایان -->
+<section id="s-payan" class="sec end">
+  <p class="num">۱۲</p>
+  <h2>سه جمله</h2>
+  <ol class="three">
+    <li>هر کسب‌وکاری سرمایه می‌خواد. اینجا، یه سبد کالا.</li>
+    <li>درآمد از فروش کالای واقعی میاد: اول فروش خودت، بعد پورسانت شبکه‌ت.</li>
+    <li>تیمت تو رو کپی می‌کنه. پس جدی شروع کن.</li>
+  </ol>
+  <p class="recall" id="recall"></p>
+  <h3 class="mt">پیام آماده برای حامیت</h3>
+  <textarea id="msg" rows="6" aria-label="پیام برای حامی"></textarea>
+  <div class="row">
+    <button class="btn" id="share">فرستادن برای حامیم</button>
+    <button class="btn ghost" id="copy">کپی پیام</button>
+  </div>
+  <p class="hint" id="copied" aria-live="polite"></p>
+  <p class="foot">این صفحه هیچ اطلاعاتی از تو جایی نمی‌فرسته. انتخاب‌هات فقط روی همین گوشی می‌مونه.<br>همه‌ی عددها حساب نمونه‌ست، نه قول.</p>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
